@@ -1,0 +1,16 @@
+{
+  "name": "nouveau-dossier",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "type": "module",
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mariadb": "^3.4.5"
+  }
+}
